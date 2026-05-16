@@ -1,0 +1,88 @@
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Student Rank Form</title>
+
+    <script>
+
+        function validateMarks() {
+
+            let marks =
+                document.getElementById("marks").value;
+
+            if(marks < 0 || marks > 100) {
+
+                alert("Marks should be between 0 and 100");
+
+                return false;
+            }
+
+            return true;
+        }
+
+    </script>
+
+</head>
+
+<body style="
+    margin:0;
+    font-family:Arial;
+    background:#f4f4f4;
+">
+
+    <div style="
+        text-align:center;
+        padding-top:150px;
+    ">
+
+        <h1>Student Rank Form</h1>
+
+        <form action="RankServlet"
+              method="post"
+              onsubmit="return validateMarks()">
+
+            Enter Marks :
+
+            <input
+                type="number"
+                id="marks"
+                name="marks"
+                min="0"
+                max="100"
+                required>
+
+            <br><br>
+
+            <input
+                type="submit"
+                value="Submit">
+
+        </form>
+
+    </div>
+
+    <footer style="
+        position:fixed;
+        bottom:0;
+        left:0;
+        width:100%;
+        background:#1f1f1f;
+        color:white;
+        text-align:center;
+        padding:15px;
+        font-size:18px;
+        font-family:Arial;
+        font-weight:bold;
+        border-top:2px solid #000;
+    ">
+
+        © 24071A05J7 | All Rights Reserved
+
+    </footer>
+
+</body>
+
+</html>
